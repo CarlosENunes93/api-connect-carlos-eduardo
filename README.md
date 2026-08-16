@@ -46,7 +46,7 @@ Pré-requisitos
 É necessário possuir o Node.js e o npm instalados no computador.
 
 1. Clonar o repositório
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/CarlosENunes93/api-connect-carlos-eduardo.git
 2. Acessar a pasta do projeto
 cd api-connect
 3. Instalar as dependências
